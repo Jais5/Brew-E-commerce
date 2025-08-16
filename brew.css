@@ -1,0 +1,32 @@
+.bg-banner{
+    background-image: url("https://ik.imagekit.io/eagkfwgx4/Untitled%20design%20(6).png?updatedAt=1750000068908");
+    height:600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bg-card1{
+    background-image: url("https://ik.imagekit.io/eagkfwgx4/Untitled%20design%20(12).png?updatedAt=1750017785629");
+    height: 400px;
+   
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bg-card2{
+    background-image: url("https://ik.imagekit.io/eagkfwgx4/Untitled%20design%20(10).png?updatedAt=1750016540184");
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bg-card3{
+    background-image: url("https://ik.imagekit.io/eagkfwgx4/Untitled%20design%20(7).png?updatedAt=1750013215735");
+    height: 400px;
+   
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bg-card4{
+    background-image: url("https://ik.imagekit.io/eagkfwgx4/Untitled%20design%20(9).png?updatedAt=1750014784800");
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
